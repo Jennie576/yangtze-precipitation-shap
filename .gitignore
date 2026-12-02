@@ -1,0 +1,13 @@
+.work/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+*.npz
+*.npy
+*.h5
+*.pt
+*.tif
+*.nc
+*.nc4
+*.zip
